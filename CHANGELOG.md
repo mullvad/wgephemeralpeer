@@ -19,7 +19,7 @@ Line wrap the file at 100 chars.                                              Th
 * **Fixed**: for any bug fixes.
 * **Security**: in case of vulnerabilities.
 
-## [UNRELEASED]
+## [1.0.7] - 2026-12-15
 ### Security
 - Use Go 1.26.12.
 - Update golang.org/x/net dependency.
