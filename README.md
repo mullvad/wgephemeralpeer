@@ -1,7 +1,5 @@
 # wgephemeralpeer
 
-**Note for OpenWrt users: For building directly on the device, do a checkout of the revision tagged with `v1.0.4`.**
-
 This repository contains a library that can be used to negotiate ephemeral
 peers in the realm of Mullvad.
 
@@ -45,9 +43,14 @@ configured for your tunnel.
 
 ### Build from source
 
-To build from source, run `make` in the repository. Note that the result may
-depend on the go-version you have installed. If podman is installed you can
-also use the release targets to build in a container.
+To build mullvad-upgrade-tunnel from source, run `make` in the repository. This requires git, go
+and make. Note that the result may depend on the go-version you have installed. Alternatively, if
+git, make and podman are installed you can also use the release targets to build reproducibly, in a
+container.
+
+**Note for OpenWrt users:** For building directly on the device, make sure to build a version
+supported by the installed go version. mullvad-upgrade-tunnel v1.0.7 can be built on OpenWrt
+25.12.6 if golang 1.26.12 is installed.
 
 ### macOS
 
